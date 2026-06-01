@@ -1,0 +1,38 @@
+bundle: agent-forge-improvement
+items:
+  - id: agent/improvement/improvement-implementer
+    kind: agent
+    name: improvement-implementer
+    domain: improvement
+    license: MIT
+    description: "Implement an approved improvement plan as the smallest correct diff, confined to the target repo and following its style. Use as the build step of an automated "
+  - id: agent/improvement/improvement-orchestrator
+    kind: agent
+    name: improvement-orchestrator
+    domain: improvement
+    license: MIT
+    description: "Coordinates a safe self-improvement loop for a software product: select a high-value improvement, plan it, implement it on an isolated branch, test it, review i"
+  - id: agent/improvement/improvement-planner
+    kind: agent
+    name: improvement-planner
+    domain: improvement
+    license: MIT
+    description: "Turn a chosen improvement into a minimal, testable implementation plan: exact files to touch, the smallest correct approach, the test that proves it, and a roll"
+  - id: agent/improvement/improvement-researcher
+    kind: agent
+    name: improvement-researcher
+    domain: improvement
+    license: MIT
+    description: "Research high-value improvement opportunities in a codebase or product: bugs, missing tests, performance, security, developer experience, stale deps, docs gaps."
+  - id: agent/improvement/improvement-reviewer
+    kind: agent
+    name: improvement-reviewer
+    domain: improvement
+    license: MIT
+    description: "Adversarially review a proposed improvement diff before it becomes a PR: correctness, security, regressions, and scope. Use as the final gate of an automated im"
+  - id: agent/improvement/improvement-tester
+    kind: agent
+    name: improvement-tester
+    domain: improvement
+    license: MIT
+    description: "Verify an improvement actually works: add or extend tests, run the suite, and report pass/fail with evidence. Use as the verification step of an automated impro"
